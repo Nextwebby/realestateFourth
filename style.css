@@ -1,0 +1,449 @@
+@import url('https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&display=swap');
+
+:root {
+    --orange: #ff0f7b;
+    --lightor:#ff6f00;
+    --gray: #b0b0b0;  
+}
+.gray{
+    color: gray;
+}
+.pink{
+  color: var(--orange);
+}
+
+.navbar-brand{
+     font-family: "Mozilla Headline", sans-serif;
+}
+
+.navbar-nav a:hover {
+    color: var(  --orange);
+    border-bottom: 2px solid var(  --orange);
+}
+.navbar{
+  box-shadow: rgba(0, 0, 0, 0.45) 0px 25px 20px -20px;
+}
+
+/* hero section */
+.hero-section {
+  background:linear-gradient(rgba(17, 16, 16, 0.5)),url("image/house3.jpg") center/cover no-repeat;
+   height: 650px;
+
+
+}
+.hero-section h2 {
+  font-size: 2.5rem;
+}
+.carousel-inner img {
+  height: 350px;
+  object-fit: cover;
+}
+
+.rounded-4 {
+  border-radius: 50px !important;
+}
+
+
+/* btn */
+.btn1{
+	background-color:rgba(255,255,255,0.25);
+	border: 2px solid rgba(255,255,255,0.40);
+	backdrop-filter: blur(5px);
+	box-shadow:2px 2px 5px rgba(0, 0, 0, 0.40);
+	text-transform: capitalize;
+	color: var(--orange);
+	padding: .4rem 2rem;
+	border-radius: 1.5rem;
+	font-size: 20 px;
+	cursor: pointer;
+	position: relative;
+	text-align: center;
+}
+.btn1::before{
+	position: absolute;
+	content: '';
+	top: 0;
+	left: 0;
+	height: 100%;
+	width: 0;
+	border-radius: 30px;
+	background-color: var(--orange);
+	z-index: -1;
+	transition: ease-out 0.4s;
+	text-align: center;
+}
+.btn1:hover::before{
+	width: 100%;
+}
+.btn1:hover {
+	background-color: #f0569b;
+	color: #fff;
+}
+
+.parent:hover .child{
+display: block !important;
+background-color: rgba(255, 140, 0, 0.3)!important;
+transition: all 3s;
+border-radius: 30px;
+}
+
+.details {
+    display: none;
+}
+
+.divbox {
+    height: 25vh;
+    width: 25vh;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 12px 28px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset;
+    cursor: pointer;
+    border-radius: 30px;
+}
+
+.boxshadow {
+    background-image:linear-gradient(rgba(97, 94, 94, 0.8)),url("image/bg5.jpg");
+    background-size: cover;
+    height: 500px;
+   
+}
+.ser{
+    border-radius: 60px;
+}
+/*  */
+.card-container {
+  width: 300px;
+  height: 300px;
+  position: relative;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+.card {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+}
+
+.card .front-content {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1)
+}
+
+.card .front-content p {
+  font-size: 32px;
+  font-weight: 700;
+  opacity: 1;
+  background: linear-gradient(-45deg, #f89b29 0%, #ff0f7b 100% );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1)
+}
+
+.card .content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  background: linear-gradient(-45deg, #f89b29 0%, #ff0f7b 100% );
+  color: #e8e8e8;
+  padding: 20px;
+  line-height: 1.5;
+  border-radius: 5px;
+  pointer-events: none;
+  transform: translatex(96%);
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+}
+
+.card .content .heading {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.card:hover .content {
+  transform: translateY(0);
+}
+
+.card:hover .front-content {
+  transform: translateX(20%);
+}
+
+.card:hover .front-content img {
+  opacity: 0;
+}
+footer{
+    background-image: url('https://templatemo.com/templates/templatemo_568_digimedia/assets/images/quote-bg-v2.jpg');
+    height: 200px;
+}
+.servicenav{
+    box-shadow: rgba(0, 0, 0, 0.45) 0px 25px 20px -20px;
+}
+.size{
+  font-size: 3rem;
+}
+
+
+
+.cont{
+  margin-top: 100px;
+
+}
+
+/* card */
+.card1 {
+  position: relative;
+  width: 190px;
+  height: 254px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  padding: 12px;
+  gap: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: black;
+}
+
+.card1::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  left: -5px;
+  margin: auto;
+  width: 200px;
+  height: 264px;
+  border-radius: 10px;
+  background: linear-gradient(-45deg, rgb(245, 186, 78)  0%,  #ff0f7b 100% );
+  z-index: -10;
+  pointer-events: none;
+  transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card1::after {
+  content: "";
+  z-index: -1;
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(-45deg, rgb(245, 186, 78) 0%,  #ff0f7b 100% );
+  transform: translate3d(0, 0, 0) scale(0.95);
+  filter: blur(20px);
+}
+
+.heading {
+  font-size: 20px;
+  text-transform: capitalize;
+  font-weight: 700;
+}
+
+.card1 p:not(.heading) {
+  font-size: 14px;
+}
+
+.card1 p:last-child {
+  color: var(--lightor);
+  font-weight: 600;
+}
+
+.card1:hover::after {
+  filter: blur(30px);
+}
+
+.card1:hover::before {
+  transform: rotate(-90deg) scaleX(1.34) scaleY(0.77);
+}
+
+.card{
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.hii2{
+  box-shadow: rgba(0, 0, 0, 0.45) 0px 25px 20px -20px;
+}
+
+.parent:hover .child{
+display: block !important;
+background-color: rgba(255, 15, 123,0.4)!important;
+transition: all 1s;
+}
+.round {
+    height: 150px;
+    width: 150px;
+    border-radius: 100%;
+    border: 5px solid var(--pink);
+}
+
+.round:hover {
+    background-color: rgba(248, 160, 160, 0.5);
+}
+
+.boxshadow1 {
+    background-image:linear-gradient(rgba(0, 0, 0, 0.5)),url("image/bg5.jpg");
+    background-size: cover;
+    height: 500px;
+     background-attachment: fixed;
+}
+/* contact */
+.form1{
+  background-color: rgb(245, 245, 245,0.3);
+  border-radius: 30px;
+
+}
+.bgim{
+  background-image: linear-gradient(to right,rgba(0, 0, 0, 0.6)),url('image/house3.jpg');
+  background-size: cover ;
+  /* height: 100vh; */
+  background-attachment: fixed;
+}
+.bgim input{
+  background-color: transparent;
+  border: none;
+  border-bottom: white 2px solid;
+}
+.bgim input::placeholder{
+  color: white
+}
+.bgim input:focus{
+  background-color: transparent;
+  border: none;
+  outline: none;
+  border-bottom: white 2px solid;
+}
+.con1{
+  padding: 40px;
+  border-radius: 20px;
+}
+
+/* testimonials */
+.testimonial-card {
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+.testimonial-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin: auto;
+}
+.testimonial-card.inactive {
+    opacity: 1;
+    transform: scale(0.85);
+}
+.testimonial-card.active {
+    opacity: 3;
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+/* image border scrolling */
+.imghover{
+  border: var(--orange) 5px solid;
+}
+
+/* services section */
+
+.im{
+     background:linear-gradient(rgba(17, 16, 16, 0.5)),url('image/im3.jpg') center/cover no-repeat;
+     /* height: 650px; */
+
+  }
+/* Service Section Styling */
+.services {
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+@media (max-width: 768px) {
+  .services { background-attachment: scroll; }
+}
+
+
+/* Flip Card Base */
+.flip-card {
+  background-color: transparent;
+  perspective: 1000px;
+}
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 20rem;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 20rem;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+/* Transparent Glass Card */
+.service-card {
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255,255,255,0.2);
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.3);
+  height: 20rem;
+}
+
+/* Front Card Styling */
+.flip-card-front {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Back Card Styling */
+.flip-card-back {
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.service-icon {
+  width: 80px;
+  height: 80px;
+}
+
+/* properties */
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    background: rgba(255, 255, 255, 0.9);
+  }
+  .card:hover {
+    transform: scale(1.03);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+  }
+  .prosize{
+    width: 356px;
+    height: 230px;
+  }
+  
+   
+  .item-card {
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+    .item-card:hover {
+      transform: scale(1.05);
+    }
